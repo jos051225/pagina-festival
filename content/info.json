@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    { "id": "edad", "p": "¿Hay edad mínima?", "r": "Por confirmar. Mientras tanto, cuenta con que menores de edad entren solo acompañados de una persona adulta responsable." },
+    { "id": "horario", "p": "¿A qué hora abren las puertas?", "r": "El viernes 13 a las 16:00, hora de Panamá. El horario de sábado y domingo se publica en el programa; la última actuación de cada noche termina pasada la medianoche." },
+    { "id": "reingreso", "p": "¿Puedo salir y volver a entrar?", "r": "Con el pase de 3 días y el VIP, sí: la pulsera permite salir y volver a entrar. Con el pase de 1 día, la salida es definitiva (de demostración)." },
+    { "id": "pago", "p": "¿Cómo se pagan las entradas?", "r": "En este sitio de demostración no se paga nada: el pedido arma un mensaje de ejemplo para WhatsApp a un número ficticio. La venta real está por confirmar." },
+    { "id": "camping", "p": "¿Qué incluye el camping?", "r": "Una plaza por persona en la zona de tiendas, del viernes al lunes por la mañana, con agua y baños cerca. Trae tu propia tienda (de demostración)." },
+    { "id": "lluvia", "p": "¿Qué pasa si llueve?", "r": "Agosto es temporada de lluvias en Panamá. Los escenarios tienen techo; el público no. Trae impermeable ligero: los paraguas grandes no se permiten delante del Escenario Mayor (de demostración)." },
+    { "id": "comida", "p": "¿Puedo entrar con comida y bebida?", "r": "Agua en botella reutilizable vacía, sí: hay puntos para rellenarla. Comida y bebidas de fuera, no; dentro está la zona de gastronomía (de demostración)." },
+    { "id": "agenda", "p": "¿Cómo armo mi agenda?", "r": "Toca el corazón junto a cada artista, en el line-up o en el programa. «Mi agenda» ordena los sets por hora y te avisa si dos se cruzan. Se guarda solo en este navegador." }
+  ],
+  "normas": [
+    "Sin envases de vidrio ni objetos cortantes.",
+    "Sin drones ni equipo de grabación profesional sin acreditación.",
+    "Sin fuego ni fogatas en la playa ni en el camping.",
+    "Recoge lo que traigas: hay puntos de reciclaje en cada zona.",
+    "Respeta a las demás personas: cualquier acoso se reporta en Información y se saca del recinto a quien lo cometa."
+  ],
+  "accesibilidad": [
+    "Pasarelas firmes sobre la arena desde el acceso hasta el Escenario Mayor y la zona de gastronomía (por confirmar).",
+    "Plataforma con vista al Escenario Mayor para personas usuarias de silla de ruedas y una persona acompañante (por confirmar).",
+    "Baños adaptados junto a cada módulo de servicios (por confirmar).",
+    "Se permite el ingreso con perros de asistencia."
+  ]
+}

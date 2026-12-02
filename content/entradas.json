@@ -1,0 +1,9 @@
+{
+  "max": 10,
+  "pases": [
+    { "id": "dia", "nombre": "Pase 1 día", "precio": 45.00, "corto": "1 día", "detalle": "Entrada a los tres escenarios el día que elijas.", "incluye": ["Escenario Mayor, Sombra y Sound System", "Zona de gastronomía", "Eliges el día al canjear"], "color": "coral" },
+    { "id": "tres", "nombre": "Pase 3 días", "precio": 110.00, "corto": "3 días", "detalle": "Viernes, sábado y domingo, con salida y reingreso.", "incluye": ["Los tres días completos", "Salida y reingreso con pulsera", "Zona de gastronomía"], "color": "ambar", "destacado": true },
+    { "id": "vip", "nombre": "VIP 3 días", "precio": 240.00, "corto": "VIP", "detalle": "Los tres días, con acceso a una zona elevada frente al Escenario Mayor.", "incluye": ["Los tres días completos", "Zona elevada frente al Escenario Mayor"], "color": "magenta" }
+  ],
+  "camping": { "id": "camping", "nombre": "Camping 3 noches", "precio": 30.00, "corto": "Camping", "detalle": "Complemento por persona: una plaza en la zona de camping junto al mar, del viernes al lunes por la mañana. Se compra junto con un pase; no da entrada a los escenarios.", "foto": "recinto-camping", "alt": "Zona de camping con tiendas de colores sobre la hierba, frente al mar al atardecer" }
+}

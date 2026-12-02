@@ -1,0 +1,16 @@
+# Patrones anclados con "/" para que /Imagenes/ (PNG originales, solo local) no choque con
+# sitio/imagenes/ (WebP publicados) en Windows, donde las mayúsculas no distinguen carpetas.
+node_modules/
+/_to_delete/
+/Imagenes/*.png
+/capturas/
+/dist/
+*.mp4
+PROMPT_*.md
+Thumbs.db
+.DS_Store
+/versiones/
+/Imagenes/*.jpeg
+
+# Material de correcciones (videos y capturas del usuario), solo local
+/Correciones*/

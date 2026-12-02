@@ -1,0 +1,180 @@
+{
+  "_nota": "Rótulos de la interfaz por zona. Variables siempre disponibles: {marca} {marcaCompleta} {lema} {aviso} {ficticios} {numero} {moneda} {fechas} {lugar}. Plurales: { \"cero\"?, \"uno\", \"otros\" } con la variable n.",
+  "meta": {
+    "titulo": "{marcaCompleta} · Reggae y salsa frente al mar",
+    "descripcion": "{marcaCompleta}: festival ficticio de reggae y salsa frente al mar, del 13 al 15 de agosto de 2027. {aviso}",
+    "pagina": "{pagina} · {marcaCompleta}"
+  },
+  "saltar": "Saltar al contenido",
+  "noscript": "{marcaCompleta} necesita JavaScript para mostrar el programa y las entradas. {aviso}",
+  "sintonia": {
+    "_nota": "Entrada «Sintonía» (M118). Frecuencias y emisoras ficticias. Cada emisora muestra la foto y el nombre del artista con ese id (artistas.json). La separación entre frecuencias decide el ritmo: la banda frena, así que las últimas emisoras van más juntas en MHz pero no en tiempo.",
+    "saltar": "Saltar",
+    "saltarAria": "Saltar la entrada y ver la portada",
+    "lectura": "{freq} MHz",
+    "aviso": "Dial de demostración",
+    "emisoras": [
+      { "freq": 89.1, "id": "iris-calma" },
+      { "freq": 92.3, "id": "metales-de-altamar" },
+      { "freq": 96.2, "id": "congas-del-muelle" },
+      { "freq": 99.4, "id": "selecta-faro" },
+      { "freq": 100.9, "id": "saxo-marea" }
+    ],
+    "final": { "freq": 101.7, "nombre": "{marca}", "foto": "escenario-noche" }
+  },
+  "cabecera": {
+    "inicioAria": "{marcaCompleta}, inicio",
+    "menuAria": "Principal",
+    "menu": "Menú",
+    "agenda": "Agenda",
+    "agendaAria": { "cero": "Mi agenda, vacía", "uno": "Mi agenda, 1 set guardado", "otros": "Mi agenda, {n} sets guardados" },
+    "entradas": "Entradas"
+  },
+  "nav": { "inicio": "Inicio", "lineup": "Line-up", "programa": "Programa", "agenda": "Mi agenda", "entradas": "Entradas", "recinto": "Recinto", "info": "Info" },
+  "pie": {
+    "aviso": "{aviso}",
+    "lema": "{lema}",
+    "fechas": "{fechas} · {lugar}",
+    "navAria": "Pie de página",
+    "contacto": "Contacto: por confirmar",
+    "sinMusica": "Sin audio: las barras de ecualizador son solo un adorno."
+  },
+  "comun": {
+    "ficticios": "{ficticios}",
+    "verTodo": "Ver todo el line-up",
+    "verPrograma": "Ver el programa",
+    "verEntradas": "Ver entradas",
+    "verRecinto": "Ver el plano del recinto",
+    "volverInicio": "Volver al inicio",
+    "cabeza": "Cabeza de cartel",
+    "horario": "{dia} · {inicio}–{fin}",
+    "enEscenario": "{escenario}",
+    "precio": "{moneda} {precio}"
+  },
+  "agenda": {
+    "anadir": "Añadir a mi agenda",
+    "quitar": "Quitar de mi agenda",
+    "corazonAnadir": "Añadir {nombre} a mi agenda",
+    "corazonQuitar": "Quitar {nombre} de mi agenda",
+    "anadido": "{nombre} está en tu agenda.",
+    "quitado": "{nombre} salió de tu agenda.",
+    "copiar": "Copiar mi agenda",
+    "copiado": "Copiada ✓",
+    "copiaOk": "Agenda copiada al portapapeles.",
+    "copiaError": "No se pudo copiar: selecciona el texto y cópialo a mano.",
+    "textoTitulo": "Mi agenda en el {marcaCompleta} 2027",
+    "textoLinea": "{dia} {inicio}–{fin} · {nombre} ({escenario})",
+    "textoCruce": "  ⚠ se cruza con {otro}",
+    "cruce": "Se cruza con {otro} ({escenario}, {inicio}–{fin}).",
+    "crucesResumen": { "cero": "Ningún cruce de horarios.", "uno": "1 cruce de horarios: decide a cuál vas.", "otros": "{n} cruces de horarios: decide a cuál vas." },
+    "contador": { "cero": "Sin sets guardados", "uno": "1 set guardado", "otros": "{n} sets guardados" },
+    "previa": "Así queda el texto que se copia",
+    "vaciar": "Vaciar agenda"
+  },
+  "lineup": {
+    "filtrosAria": "Filtrar artistas",
+    "dia": "Día",
+    "genero": "Género",
+    "escenario": "Escenario",
+    "todos": "Todos",
+    "todas": "Todos",
+    "contador": { "cero": "Ningún artista con esos filtros", "uno": "1 artista", "otros": "{n} artistas" },
+    "limpiar": "Quitar filtros",
+    "vacio": "Nadie toca con esa combinación. Prueba con otro día o quita los filtros.",
+    "verFicha": "Ver la ficha de {nombre}",
+    "generos": { "reggae": "Reggae", "salsa": "Salsa", "fusion": "Fusión y más" }
+  },
+  "artista": {
+    "volver": "Todo el line-up",
+    "cuando": "Cuándo",
+    "donde": "Dónde",
+    "genero": "Género",
+    "anterior": "Antes ese día",
+    "siguiente": "Después ese día",
+    "navAria": "Otros artistas del mismo día",
+    "eqAria": "Barras de ecualizador decorativas, sin sonido",
+    "noExiste": "Ese artista no está en el cartel."
+  },
+  "programa": {
+    "tabsAria": "Días del festival",
+    "rejillaAria": "Horario del {dia} por escenario",
+    "escenario": "Escenario",
+    "hora": "Hora",
+    "nada": "Sin actuaciones en este escenario ese día."
+  },
+  "entradas": {
+    "anadir": "Añadir",
+    "anadida": "Añadida ✓",
+    "menos": "Quitar uno de {nombre}",
+    "mas": "Añadir uno de {nombre}",
+    "cantidadAria": "Cantidad de {nombre}",
+    "maximo": "Máximo {n} por tipo.",
+    "enPedido": { "cero": "", "uno": "1 en tu pedido", "otros": "{n} en tu pedido" },
+    "verPedido": "Mi pedido",
+    "verPedidoAria": { "cero": "Mi pedido, vacío", "uno": "Mi pedido, 1 entrada", "otros": "Mi pedido, {n} entradas" },
+    "porPersona": "por persona",
+    "talon": "Talón",
+    "avisoAnadida": "{nombre} añadido a tu pedido. Total: {total}.",
+    "avisoMax": "Ya tienes el máximo de {n} {nombre}."
+  },
+  "panel": {
+    "ceja": "Demostración · no se paga ni se envía nada",
+    "titulo": "Mi pedido",
+    "cerrar": "Cerrar",
+    "listaAria": "Entradas en tu pedido",
+    "vacio": "Tu pedido está vacío. Elige un pase y aquí se arma el mensaje.",
+    "vacioCta": "Ver los pases",
+    "linea": "{cantidad} × {nombre}",
+    "total": "Total estimado",
+    "totalNota": "precios de demostración",
+    "quitar": "Quitar {nombre}",
+    "vaciar": "Vaciar pedido",
+    "nombre": "Tu nombre (opcional)",
+    "previa": "Así quedaría tu mensaje",
+    "copiar": "Copiar mensaje",
+    "copiado": "Copiado ✓",
+    "copiaOk": "Mensaje copiado al portapapeles.",
+    "copiaError": "No se pudo copiar: selecciona el texto y cópialo a mano.",
+    "whatsapp": "WhatsApp (demo)",
+    "demo": "El número {numero} es ficticio: el enlace abre WhatsApp con tu mensaje, pero no le llega a nadie.",
+    "msgSaludo": "Hola, quiero estas entradas para el {marcaCompleta} 2027 (pedido de demostración):",
+    "msgLinea": "{i}. {cantidad} × {nombre} — {subtotal}",
+    "msgTotal": "Total estimado: {total}",
+    "msgNombre": "A nombre de: {nombre}"
+  },
+  "recinto": {
+    "planoAria": "Plano ilustrado del recinto con {n} puntos. Usa Tab para recorrerlos.",
+    "cerrar": "Cerrar",
+    "puntoAria": "{nombre}: ver detalles",
+    "tipos": { "escenario": "Escenario", "zona": "Zona", "servicio": "Servicio" },
+    "leyenda": "Leyenda",
+    "mar": "Océano Pacífico",
+    "playa": "Playa",
+    "via": "Vía de acceso (por confirmar)"
+  },
+  "info": {
+    "preguntas": "Preguntas frecuentes",
+    "normas": "Normas",
+    "accesibilidad": "Accesibilidad",
+    "contacto": "Contacto",
+    "demo": "De demostración"
+  },
+  "cuenta": {
+    "antes": "Faltan",
+    "dias": { "uno": "día", "otros": "días" },
+    "horas": { "uno": "hora", "otros": "horas" },
+    "min": { "uno": "min", "otros": "min" },
+    "seg": { "uno": "seg", "otros": "seg" },
+    "accesible": "Faltan {d} días, {h} horas y {m} minutos para abrir puertas.",
+    "pie": "para abrir puertas · viernes 13, 16:00 (hora de Panamá)",
+    "enCurso": "El festival ya empezó",
+    "enCursoPie": "Hasta el domingo 15 por la noche. Mira quién toca ahora en el programa.",
+    "terminado": "El festival terminó",
+    "terminadoPie": "Gracias por venir a la orilla. Esta edición era de demostración."
+  },
+  "noEncontrada": {
+    "titulo": "Esta página no está en el cartel",
+    "texto": "La dirección no existe o cambió. Vuelve al inicio o busca en el line-up.",
+    "cta": "Volver al inicio"
+  }
+}

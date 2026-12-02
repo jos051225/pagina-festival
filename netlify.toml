@@ -1,0 +1,22 @@
+# Publicación en Netlify (vía GitHub): la carpeta publicable es sitio/
+# Netlify no compila nada: lo publicado se versiona ya construido (node build-all.mjs antes de cada commit).
+[build]
+  publish = "sitio"
+  command = ""
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/imagenes/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/assets/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

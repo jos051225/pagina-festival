@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Cascarón sin prosa: los textos entre etiquetas con data-t y los atributos data-t-* los inyecta build-data.mjs desde content\*.json (y main.js los vuelve a aplicar al arrancar). -->
+<title data-t="ui.meta.titulo">Festival Pacífico · Reggae y salsa frente al mar</title>
+<meta name="description" data-t-content="ui.meta.descripcion" content="Festival Pacífico: festival ficticio de reggae y salsa frente al mar, del 13 al 15 de agosto de 2027. Sitio de demostración: festival, artistas, fechas, precios y datos de contacto son ficticios.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A0F2C">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/estilos.css">
+<script>
+  /* Los motions se aplican por vista (router). La entrada «Sintonía» (M118) corre solo en la portada, una vez por
+     sesión (#/?intro=1 la fuerza), con movimiento. html.con-sintonia tapa la página (telón azul noche) hasta que
+     se monta la capa; si algo falla, el telón se quita solo a los 4 s. */
+  window.MOTION_MANUAL = true;
+  (function () {
+    var h = document.documentElement, quieto = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var portada = /^(#\/?(\?.*)?)?$/.test(location.hash);
+    var forzar = /[?&]intro=1(&|$)/.test(location.hash + '&' + location.search.slice(1));
+    var vista = false;
+    try { vista = window.sessionStorage.getItem('pacifico.sintonia') === '1'; } catch (e) { vista = false; }
+    h.classList.add('js');
+    if (!quieto && portada && (forzar || !vista)) {
+      h.classList.add('con-sintonia');
+      setTimeout(function () { if (!window.__sintoniaMontada) h.classList.remove('con-sintonia'); }, 4000);
+    }
+  })();
+</script>
+</head>
+<body>
+<a class="saltar" href="#app" data-t="ui.saltar">Saltar al contenido</a>
+
+<!-- M07 header-invert: un solo interruptor (data-on) para la cabecera y sus botones, sin transición de color -->
+<header class="hdr" data-motion="header-invert" data-on="dark">
+  <div class="hdr-in">
+    <a class="brand" href="#/" data-nav="inicio" data-t-aria-label="ui.cabecera.inicioAria" aria-label="Festival Pacífico, inicio">
+      <span class="brand-mark"><img src="imagenes/logo-pacifico-320.webp" alt="" width="320" height="335" decoding="async"></span>
+      <span class="brand-name" data-t="marca.nombre">Pacífico</span>
+    </a>
+    <nav class="hdr-nav" id="menu" data-t-aria-label="ui.cabecera.menuAria" aria-label="Principal">
+      <a href="#/lineup" data-nav="lineup" data-t="ui.nav.lineup">Line-up</a>
+      <a href="#/programa" data-nav="programa" data-t="ui.nav.programa">Programa</a>
+      <a href="#/entradas" data-nav="entradas" data-t="ui.nav.entradas">Entradas</a>
+      <a href="#/recinto" data-nav="recinto" data-t="ui.nav.recinto">Recinto</a>
+      <a href="#/info" data-nav="info" data-t="ui.nav.info">Info</a>
+      <a class="solo-menu" href="#/agenda" data-nav="agenda" data-t="ui.nav.agenda">Mi agenda</a>
+    </nav>
+    <div class="hdr-acc">
+      <a class="hdr-agenda" href="#/agenda" data-nav="agenda" data-agenda-btn>
+        <svg class="ico-cor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg>
+        <span class="hdr-agenda-t" data-t="ui.cabecera.agenda">Agenda</span> <span class="hdr-badge" data-badge-agenda>0</span>
+      </a>
+      <a class="hdr-cta" href="#/entradas" data-nav="entradas" data-t="ui.cabecera.entradas">Entradas</a>
+      <button type="button" class="hdr-menu" aria-expanded="false" aria-controls="menu"><span data-t="ui.cabecera.menu">Menú</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="app" tabindex="-1">
+  <noscript><p class="sin-js" data-t="ui.noscript">Festival Pacífico necesita JavaScript para mostrar el programa y las entradas. Sitio de demostración: festival, artistas, fechas, precios y datos de contacto son ficticios.</p></noscript>
+</main>
+
+<footer class="pie" data-theme="dark">
+  <div class="pie-in">
+    <div class="pie-marca" aria-hidden="true"><img class="pie-logo" src="imagenes/logo-pacifico-320.webp" alt="" width="320" height="335" loading="lazy" decoding="async"><p class="pie-nombre" data-t="marca.nombreCompleto">Festival Pacífico</p></div>
+    <div class="pie-txt">
+      <p class="pie-lema" data-t="ui.pie.lema">Reggae y salsa frente al mar</p>
+      <p data-t="ui.pie.fechas">Del viernes 13 al domingo 15 de agosto de 2027 · Costa del Pacífico, Panamá · lugar por confirmar</p>
+      <p data-t="ui.pie.contacto">Contacto: por confirmar</p>
+    </div>
+    <nav class="pie-nav" data-t-aria-label="ui.pie.navAria" aria-label="Pie de página">
+      <a href="#/lineup" data-t="ui.nav.lineup">Line-up</a>
+      <a href="#/programa" data-t="ui.nav.programa">Programa</a>
+      <a href="#/agenda" data-t="ui.nav.agenda">Mi agenda</a>
+      <a href="#/entradas" data-t="ui.nav.entradas">Entradas</a>
+      <a href="#/recinto" data-t="ui.nav.recinto">Recinto</a>
+      <a href="#/info" data-t="ui.nav.info">Info</a>
+    </nav>
+    <div class="pie-avisos">
+      <p class="pie-aviso" data-t="ui.pie.aviso">Sitio de demostración: festival, artistas, fechas, precios y datos de contacto son ficticios.</p>
+      <p data-t="ui.comun.ficticios">Artistas ficticios · demostración</p>
+      <p data-t="ui.pie.sinMusica">Sin audio: las barras de ecualizador son solo un adorno.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Mi pedido: M32 slide-over-panel (modo capa); M98 quote-badge-bump y M99 quote-line-merge por API -->
+<div class="cp-overlay" id="pedido" role="dialog" aria-modal="true" aria-labelledby="pedido-t" aria-hidden="true" data-motion="slide-over-panel" data-mode="overlay">
+  <div class="cp-scrim" data-cerrar-pedido></div>
+  <div class="cp-sheet">
+    <div class="ped">
+      <button type="button" class="cp-close" data-cerrar-pedido data-t="ui.panel.cerrar">Cerrar</button>
+      <div class="cp-meta">
+        <p class="ceja" data-t="ui.panel.ceja">Demostración · no se paga ni se envía nada</p>
+        <h2 id="pedido-t" class="ped-t" data-t="ui.panel.titulo">Mi pedido</h2>
+      </div>
+      <div class="cp-card">
+        <ul class="ped-lista" data-ped-lista data-t-aria-label="ui.panel.listaAria" aria-label="Entradas en tu pedido"></ul>
+        <div class="ped-vacio">
+          <p data-t="ui.panel.vacio">Tu pedido está vacío. Elige un pase y aquí se arma el mensaje.</p>
+          <a class="btn btn-coral" href="#/entradas" data-cerrar-pedido data-t="ui.panel.vacioCta">Ver los pases</a>
+        </div>
+        <div class="ped-lleno">
+          <p class="ped-total"><span><span data-t="ui.panel.total">Total estimado</span> <small data-t="ui.panel.totalNota">precios de demostración</small></span><span class="ped-total-n" data-ped-total></span></p>
+          <button type="button" class="ped-vaciar" data-ped-vaciar data-t="ui.panel.vaciar">Vaciar pedido</button>
+          <label class="fld"><span data-t="ui.panel.nombre">Tu nombre (opcional)</span><input type="text" name="nombre" autocomplete="given-name" maxlength="60" data-ped-nombre></label>
+          <p class="ped-previa-t" id="ped-previa-t" data-t="ui.panel.previa">Así quedaría tu mensaje</p>
+          <pre class="ped-msg" data-ped-msg tabindex="0" aria-labelledby="ped-previa-t"></pre>
+          <div class="ped-acciones">
+            <button type="button" class="btn btn-coral" data-ped-copiar data-t-data-ok="ui.panel.copiado" data-t="ui.panel.copiar" data-ok="Copiado ✓">Copiar mensaje</button>
+            <a class="btn btn-linea" data-ped-wa target="_blank" rel="noopener noreferrer" data-t="ui.panel.whatsapp">WhatsApp (demo)</a>
+          </div>
+          <p class="ped-demo" data-t="ui.panel.demo">El número +507 0000-0000 es ficticio: el enlace abre WhatsApp con tu mensaje, pero no le llega a nadie.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<p class="sr-only" id="vivo" aria-live="polite"></p>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/textos.js"></script>
+<script src="assets/js/motions-base.js"></script>
+<script src="assets/js/motions-casas.js"></script>
+<script src="assets/js/motions-empresa.js"></script>
+<script src="assets/js/motions-cuartocedro.js"></script>
+<script src="assets/js/motions-marea.js"></script>
+<script src="assets/js/estado.js"></script>
+<script src="assets/js/vistas.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

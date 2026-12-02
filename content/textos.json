@@ -1,0 +1,82 @@
+{
+  "_nota": "Textos de cada página. Las mismas variables que interfaz.json: {marca} {marcaCompleta} {lema} {aviso} {ficticios} {numero} {moneda} {fechas} {lugar}.",
+  "inicio": {
+    "titulo": "Inicio",
+    "cartel": {
+      "foto": "escenario-noche",
+      "alt": "Escenario frente al mar de noche, con haces de luz magenta y azul sobre la arena",
+      "ceja": "Festival frente al mar · 2027",
+      "fechas": "13—15 AGO",
+      "dias": [
+        { "dia": "vie", "texto": "VIE · REGGAE" },
+        { "dia": "sab", "texto": "SÁB · SALSA" },
+        { "dia": "dom", "texto": "DOM · FUSIÓN" }
+      ],
+      "lugar": "Costa del Pacífico, Panamá",
+      "lugarNota": "lugar por confirmar",
+      "lema": "Reggae y salsa frente al mar",
+      "cta": "Comprar entradas",
+      "cta2": "Ver el line-up"
+    },
+    "marquesinaAria": "Artistas del cartel",
+    "manifiesto": {
+      "ceja": "Por qué Pacífico",
+      "texto": "Tres días con la arena todavía tibia. El viernes manda el contratiempo, el sábado mandan las trompetas y el domingo todo se mezcla. Los tres escenarios miran al mar: tú decides a cuál llegas primero y en cuál te quedas hasta que apaguen las luces."
+    },
+    "cabezas": { "ceja": "Cabezas de cartel", "titulo": "Una por noche, frente al mar" },
+    "dias": { "ceja": "Programa", "titulo": "Tres días, tres pulsos" },
+    "entradas": { "ceja": "Entradas", "titulo": "Elige tu pase", "nota": "Precios de demostración en balboas. No se cobra nada en este sitio." },
+    "recinto": {
+      "ceja": "El recinto",
+      "titulo": "Arena, sombra y un camping con vista al mar",
+      "texto": "Tres escenarios a pocos pasos entre sí, una hilera de quioscos de comida y una zona de tiendas sobre la hierba. El plano marca dónde queda cada cosa.",
+      "foto": "recinto-playa",
+      "alt": "Playa al atardecer con palmeras a la izquierda, huellas en la arena y una bandera de colores"
+    }
+  },
+  "lineup": {
+    "titulo": "Line-up",
+    "h1": "Line-up",
+    "intro": "Diecisiete nombres en tres días. Toca el corazón para guardar un set en tu agenda; toca el nombre para ver su ficha."
+  },
+  "programa": {
+    "titulo": "Programa",
+    "h1": "Programa",
+    "intro": "Cada bloque mide lo que dura el set. Hay cruces entre escenarios: guarda en tu agenda lo que no te quieres perder y te avisamos si dos se pisan."
+  },
+  "agenda": {
+    "titulo": "Mi agenda",
+    "h1": "Mi agenda",
+    "intro": "Tus sets guardados, en orden de hora. Se guardan solo en este navegador.",
+    "vacioTitulo": "Tu agenda está vacía",
+    "vacioTexto": "Toca el corazón de un artista en el line-up o en el programa y aparecerá aquí, ordenado por hora.",
+    "vacioCta": "Ir al line-up",
+    "vacioFoto": "publico-espaldas",
+    "vacioAlt": "Público de espaldas con los brazos en alto frente a un escenario iluminado de noche"
+  },
+  "entradas": {
+    "titulo": "Entradas",
+    "h1": "Entradas",
+    "intro": "Elige tus pases y la cantidad. Tu pedido se arma en «Mi pedido» como un mensaje de WhatsApp de demostración: aquí no se paga nada.",
+    "campingTitulo": "Complemento",
+    "foto": "publico-espaldas",
+    "fotoAlt": "Público de espaldas con los brazos en alto frente a un escenario iluminado de noche",
+    "notas": ["Máximo 10 entradas por tipo.", "Precios de demostración en balboas (B/.).", "La venta real, sus condiciones y devoluciones están por confirmar."]
+  },
+  "recinto": {
+    "titulo": "Recinto",
+    "h1": "Recinto",
+    "intro": "Un plano dibujado para ubicarte: toca, pasa el ratón o recorre con Tab cada punto. La distribución real está por confirmar.",
+    "campingTitulo": "Dormir junto al mar",
+    "campingTexto": "La zona de camping está sobre la hierba, a pocos pasos de la arena y con agua y baños cerca. Se reserva con el complemento de camping, por persona.",
+    "campingCta": "Añadir camping",
+    "llegarTitulo": "Cómo llegar",
+    "llegar": ["Costa del Pacífico, Panamá. Lugar exacto por confirmar.", "Transporte desde la ciudad: por confirmar.", "Estacionamiento: por confirmar."]
+  },
+  "info": {
+    "titulo": "Info",
+    "h1": "Info",
+    "intro": "Lo práctico antes de llegar. Todo lo marcado «de demostración» es un ejemplo; lo factual está por confirmar.",
+    "contacto": ["Correo: por confirmar", "Teléfono: por confirmar", "Dirección: por confirmar"]
+  }
+}

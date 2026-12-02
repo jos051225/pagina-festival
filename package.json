@@ -1,0 +1,24 @@
+{
+  "name": "festival-pacifico",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Sitio de demostración del festival ficticio Festival Pacífico (reggae y salsa frente al mar). Nivel A, estático.",
+  "type": "module",
+  "scripts": {
+    "dev": "node serve.mjs",
+    "construir": "node build-all.mjs",
+    "imagenes": "node sync-images.mjs",
+    "datos": "node build-data.mjs",
+    "standalone": "node build-standalone.mjs",
+    "verificar": "node verificar-sitio.mjs",
+    "test": "node tests/e2e.mjs",
+    "test:textos": "node tests/textos.mjs",
+    "test:v2": "node tests/v2.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/anton": "^5.2.0",
+    "@fontsource-variable/dm-sans": "^5.2.0",
+    "playwright": "1.65.0",
+    "sharp": "^0.35.5"
+  }
+}

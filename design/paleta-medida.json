@@ -1,0 +1,202 @@
+{
+ "escenario": {
+  "dominantes": [
+   {
+    "color": "#241E22",
+    "peso": 0.259
+   },
+   {
+    "color": "#0B0E11",
+    "peso": 0.217
+   },
+   {
+    "color": "#543430",
+    "peso": 0.166
+   },
+   {
+    "color": "#886071",
+    "peso": 0.154
+   },
+   {
+    "color": "#D19796",
+    "peso": 0.124
+   },
+   {
+    "color": "#2E4B71",
+    "peso": 0.081
+   }
+  ],
+  "acentos": [
+   {
+    "color": "#E1835F",
+    "peso": 0.318
+   },
+   {
+    "color": "#B4623D",
+    "peso": 0.246
+   },
+   {
+    "color": "#F7AC87",
+    "peso": 0.207
+   },
+   {
+    "color": "#C448A5",
+    "peso": 0.149
+   },
+   {
+    "color": "#6073CC",
+    "peso": 0.079
+   }
+  ]
+ },
+ "artistas": {
+  "dominantes": [
+   {
+    "color": "#0A0F14",
+    "peso": 0.334
+   },
+   {
+    "color": "#0B2241",
+    "peso": 0.242
+   },
+   {
+    "color": "#4B2F2A",
+    "peso": 0.147
+   },
+   {
+    "color": "#975B4D",
+    "peso": 0.103
+   },
+   {
+    "color": "#3A4A79",
+    "peso": 0.096
+   },
+   {
+    "color": "#DBA594",
+    "peso": 0.077
+   }
+  ],
+  "acentos": [
+   {
+    "color": "#C36648",
+    "peso": 0.272
+   },
+   {
+    "color": "#E48966",
+    "peso": 0.237
+   },
+   {
+    "color": "#AB412A",
+    "peso": 0.218
+   },
+   {
+    "color": "#F8B08B",
+    "peso": 0.211
+   },
+   {
+    "color": "#4463AC",
+    "peso": 0.062
+   }
+  ]
+ },
+ "recinto": {
+  "dominantes": [
+   {
+    "color": "#171814",
+    "peso": 0.351
+   },
+   {
+    "color": "#5B3C26",
+    "peso": 0.203
+   },
+   {
+    "color": "#DFA281",
+    "peso": 0.132
+   },
+   {
+    "color": "#293C4A",
+    "peso": 0.11
+   },
+   {
+    "color": "#7C7B7C",
+    "peso": 0.104
+   },
+   {
+    "color": "#945B35",
+    "peso": 0.1
+   }
+  ],
+  "acentos": [
+   {
+    "color": "#F6AD86",
+    "peso": 0.358
+   },
+   {
+    "color": "#A85B25",
+    "peso": 0.21
+   },
+   {
+    "color": "#F59759",
+    "peso": 0.167
+   },
+   {
+    "color": "#D17837",
+    "peso": 0.143
+   },
+   {
+    "color": "#DA9470",
+    "peso": 0.122
+   }
+  ]
+ },
+ "textura": {
+  "dominantes": [
+   {
+    "color": "#ED7961",
+    "peso": 0.215
+   },
+   {
+    "color": "#C27561",
+    "peso": 0.183
+   },
+   {
+    "color": "#6C4E5C",
+    "peso": 0.168
+   },
+   {
+    "color": "#9D635D",
+    "peso": 0.166
+   },
+   {
+    "color": "#3B3B5A",
+    "peso": 0.155
+   },
+   {
+    "color": "#DD9879",
+    "peso": 0.113
+   }
+  ],
+  "acentos": [
+   {
+    "color": "#F37F64",
+    "peso": 0.298
+   },
+   {
+    "color": "#E36E5C",
+    "peso": 0.219
+   },
+   {
+    "color": "#CD8265",
+    "peso": 0.193
+   },
+   {
+    "color": "#E79978",
+    "peso": 0.152
+   },
+   {
+    "color": "#BE6158",
+    "peso": 0.139
+   }
+  ]
+ }
+}

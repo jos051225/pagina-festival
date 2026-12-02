@@ -1,0 +1,109 @@
+{
+  "_nota": "Puntos del plano en % del dibujo (x: izquierda→derecha, y: arriba→abajo). lado = hacia dónde abre la tarjeta (der|izq); v = abajo|arriba. foto = id de imagen o null. El plano es ilustrativo: la distribución real está por confirmar. Los puntos van ordenados de arriba abajo: así la tabulación sigue el orden visual.",
+  "puntos": [
+    {
+      "id": "acceso",
+      "nombre": "Acceso principal",
+      "tipo": "servicio",
+      "x": 50,
+      "y": 11,
+      "lado": "der",
+      "v": "abajo",
+      "foto": null,
+      "texto": "Entrada peatonal, revisión de bolsos y cambio de entrada por pulsera. Ubicación exacta por confirmar."
+    },
+    {
+      "id": "auxilios",
+      "nombre": "Primeros auxilios",
+      "tipo": "servicio",
+      "x": 30,
+      "y": 18,
+      "lado": "der",
+      "v": "abajo",
+      "foto": null,
+      "texto": "Puesto sanitario abierto durante todo el horario del festival (por confirmar)."
+    },
+    {
+      "id": "informacion",
+      "nombre": "Información y pulseras",
+      "tipo": "servicio",
+      "x": 62,
+      "y": 18,
+      "lado": "der",
+      "v": "abajo",
+      "foto": null,
+      "texto": "Dudas, objetos perdidos y reposición de pulseras dañadas."
+    },
+    {
+      "id": "camping",
+      "nombre": "Camping",
+      "tipo": "zona",
+      "x": 84,
+      "y": 30,
+      "lado": "izq",
+      "v": "abajo",
+      "foto": "recinto-camping",
+      "alt": "Tiendas de campaña de colores sobre la hierba frente al mar al atardecer",
+      "texto": "Zona de tiendas sobre la hierba, con vista al mar. Se reserva con el complemento de camping."
+    },
+    {
+      "id": "sombra",
+      "nombre": "Escenario Sombra",
+      "tipo": "escenario",
+      "x": 17,
+      "y": 40,
+      "lado": "der",
+      "v": "abajo",
+      "foto": "recinto-escenario-sombra",
+      "alt": "Tarima con farolillos encendidos bajo un árbol grande, al anochecer",
+      "texto": "Tarima con farolillos bajo un árbol grande. Sets cortos, público cerca."
+    },
+    {
+      "id": "agua",
+      "nombre": "Agua y baños",
+      "tipo": "servicio",
+      "x": 66,
+      "y": 42,
+      "lado": "izq",
+      "v": "abajo",
+      "foto": null,
+      "texto": "Puntos de agua para rellenar botellas y baños. Hay otro módulo junto al camping."
+    },
+    {
+      "id": "gastronomia",
+      "nombre": "Gastronomía",
+      "tipo": "zona",
+      "x": 38,
+      "y": 44,
+      "lado": "der",
+      "v": "abajo",
+      "foto": "recinto-gastronomia",
+      "alt": "Hilera de quioscos de madera con luces colgantes y mesas de picnic sobre la arena",
+      "texto": "Una hilera de quioscos de madera con mesas largas sobre la arena."
+    },
+    {
+      "id": "mayor",
+      "nombre": "Escenario Mayor",
+      "tipo": "escenario",
+      "x": 50,
+      "y": 70,
+      "lado": "der",
+      "v": "arriba",
+      "foto": "escenario-atardecer",
+      "alt": "Escenario grande con focos encendidos sobre la arena, con el mar detrás al atardecer",
+      "texto": "El escenario grande, con el mar detrás. Delante, la zona elevada para VIP."
+    },
+    {
+      "id": "soundsystem",
+      "nombre": "Sound System",
+      "tipo": "escenario",
+      "x": 85,
+      "y": 72,
+      "lado": "izq",
+      "v": "arriba",
+      "foto": "artista-soundsystem",
+      "alt": "Torre de bocinas apiladas sobre la arena de una playa al atardecer",
+      "texto": "La torre de bocinas en la arena, a la orilla. Selectores y dub hasta tarde."
+    }
+  ]
+}

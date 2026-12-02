@@ -1,0 +1,13 @@
+{
+  "horario": { "desde": "16:00", "hasta": "01:00" },
+  "dias": [
+    { "id": "vie", "nombre": "Viernes 13", "corto": "Vie", "largo": "Viernes 13 de agosto", "fecha": "2027-08-13", "tema": "Reggae", "frase": "Puertas a las 16:00. Guitarras al atardecer, banda completa con la noche y la torre de bocinas en la arena.", "foto": "escenario-atardecer", "alt": "Escenario grande frente al mar al atardecer, con focos encendidos sobre la arena" },
+    { "id": "sab", "nombre": "Sábado 14", "corto": "Sáb", "largo": "Sábado 14 de agosto", "fecha": "2027-08-14", "tema": "Salsa", "frase": "Congas para abrir, trompetas en bloque y una orquesta completa para cerrar pasada la medianoche.", "foto": "escenario-noche", "alt": "El mismo escenario de noche, con haces de luz magenta y azul" },
+    { "id": "dom", "nombre": "Domingo 15", "corto": "Dom", "largo": "Domingo 15 de agosto", "fecha": "2027-08-15", "tema": "Fusión y cierre", "frase": "Batería, dos bajos y un trío frente al mar. El dub sigue en la playa mientras cierra el Mayor.", "foto": "publico-espaldas", "alt": "Público de espaldas con los brazos en alto frente a un escenario iluminado de noche" }
+  ],
+  "escenarios": [
+    { "id": "mayor", "nombre": "Escenario Mayor", "corto": "Mayor", "lugar": "frente al mar", "foto": "escenario-atardecer", "texto": "El escenario grande, de cara al Pacífico. Aquí tocan las cabezas de cartel cada noche." },
+    { "id": "sombra", "nombre": "Escenario Sombra", "corto": "Sombra", "lugar": "bajo el árbol", "foto": "recinto-escenario-sombra", "texto": "Una tarima con farolillos bajo un árbol grande: sets cortos y cercanos." },
+    { "id": "soundsystem", "nombre": "Sound System", "corto": "Sound System", "lugar": "en la playa", "foto": "artista-soundsystem", "texto": "Una torre de bocinas en la arena, selectores y dub hasta tarde." }
+  ]
+}

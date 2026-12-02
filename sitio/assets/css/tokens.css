@@ -1,0 +1,29 @@
+/* Generado por build-data.mjs desde design/tokens.json. No editar a mano. */
+:root {
+  --c-noche: #0A0F2C;
+  --c-noche2: #141B45;
+  --c-coral: #F2735A;
+  --c-magenta: #E04DAA;
+  --c-ambar: #FCA448;
+  --c-papel: #F4EBDD;
+  --c-papel2: #E9DCC8;
+  --c-bruma: #8C92BC;
+  --c-tinta-suave: #5E5A72;
+  --c-sobre-magenta: #0A0F2C;
+  --dia-vie: #F2735A;
+  --dia-vie-osc: #0A0F2C;
+  --dia-sab: #E04DAA;
+  --dia-sab-osc: #0A0F2C;
+  --dia-dom: #FCA448;
+  --dia-dom-osc: #0A0F2C;
+  --f-display: 'Anton', 'Impact', 'Arial Narrow', sans-serif;
+  --f-texto: 'DM Sans Variable', 'DM Sans', system-ui, sans-serif;
+  --t-rapido: 0.18s;
+  --t-medio: 0.35s;
+  --t-lento: 0.7s;
+  --e-salida: cubic-bezier(.22, 1, .36, 1);
+  --e-entrada: cubic-bezier(.55, .085, .68, .53);
+  --r-s: 6px;
+  --r-m: 14px;
+  --r-l: 26px;
+}
